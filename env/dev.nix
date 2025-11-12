@@ -14,6 +14,9 @@
   # manifests to when running `nixidy switch .#dev`.
   nixidy.target.rootPath = "./manifests/dev";
 
+  # Add the env name as suffix to all applicaton names.
+  nixidy.appendNameWithEnv = true;
+
   # Define an application called `demo`.
   applications.demo = {
     # All resources will be deployed into this namespace.

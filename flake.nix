@@ -3,7 +3,7 @@
 
   inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   inputs.flake-utils.url = "github:numtide/flake-utils";
-  inputs.nixidy.url = "github:arnarg/nixidy";
+  inputs.nixidy.url = "github:kalbasit/nixidy/app-env-suffix";
 
   outputs =
     {

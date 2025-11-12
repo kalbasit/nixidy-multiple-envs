@@ -58,15 +58,16 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1760972376,
-        "narHash": "sha256-FBgZiOZTNk16YFf69L4xoQJQKO4nmB+j7YYXCiaK8co=",
-        "owner": "arnarg",
+        "lastModified": 1762984697,
+        "narHash": "sha256-dS07AtXcz9d2JlIvQdxTkdbS7JAVVrcjxXwDyK6jN5E=",
+        "owner": "kalbasit",
         "repo": "nixidy",
-        "rev": "a9712b8a76d48d8711e774dbc7d03a83436a297a",
+        "rev": "3808a21e88e4e43309d16b1e954a788b089c3059",
         "type": "github"
       },
       "original": {
-        "owner": "arnarg",
+        "owner": "kalbasit",
+        "ref": "app-env-suffix",
         "repo": "nixidy",
         "type": "github"
       }
