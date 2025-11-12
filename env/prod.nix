@@ -1,3 +1,4 @@
+{ config, ... }:
 {
   # Set the target repository for the rendered manifests
   # and applications.
@@ -22,6 +23,9 @@
     # Automatically generate a namespace resource for the
     # above set namespace
     createNamespace = true;
+
+    # Workaround: Hardcode the env in the name.
+    name = "demo-${config.nixidy.env}";
 
     resources =
       let
